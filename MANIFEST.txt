@@ -1,0 +1,6 @@
+sha256  file
+7587e19b54b032dca7f0cf0757743727c1c647ab7ec26b5dc5eb56d0a727a67d  attachments/Hopf Arithmetic--Energy Duality A; An Arithmetic--Energy Fractal Uncertainty Principle on the Hopf Fibration.pdf
+b72301dd51072aaff29b6f0bdc969a50a260883d4fd29d24a2ad60bbe0a0542d  attachments/Hopf Arithmetic--Energy Duality B; Arithmetic--Spectral Gap Correspondence on Compact Lie Group Principal Bundles---Conditional Channel, Discrimination Threshold.pdf
+424308a86bfc74c2f3cb45dfb96a3c309ef8abc3cbd06e1cd459629a8d9d9858  attachments/Hopf Arithmetic--Energy Duality C; Viscous Spectrum and Viscous Dimension---Scaled Definitions, Discrimination Thresholds.pdf
+2910fc9c929d900d383bc2c6f5061d418a37c818752f23a6f7f6ac641248a127  attachments/Hopf Arithmetic--Energy Duality D; Encoding of Adaptive Mesh Refinement Direction Sets, Viscous Control, and Skeleton Energy.pdf
+fcc4b6d9abf239e2cd266f5a368c52e5020ef9a765f4a2bd59df9fdb7ff83a5e  attachments/Hopf Arithmetic--Energy Duality E; Cross-Categorical Interfaces in the Kakeya Context.pdf
